@@ -11,6 +11,7 @@ I wanted a simple rules engine which gives me all the flexibility to adapt , yet
 Here is a list of rules engines evaluated before creating the plainjavarules
 
 **Drools**
+
 Drools is from Jboss.
 
 Pros:
@@ -29,6 +30,7 @@ Only paid support
 Reference: http://onjava.com/pub/a/onjava/2005/08/24/drools.html?page=4 https://wiki.kuali.org/display/KULRICE/Kuali+Rice+-+Business+Rule+Management+System+%28BRMS%29+Evaluation#KualiRice-BusinessRuleManagementSystem%28BRMS%29Evaluation-DisadvantagesofDrools
 
 **Ibm Jrules**
+
 Same as Jboss , supports most features and its one of the flagship product from IBM
 
 Pros:
@@ -39,6 +41,7 @@ Licensed Software and expensive
 Expertise needed in setup and integration
 
 **Jrule Engine**
+
 Pros:
 xml based
 Simple and easy to learn
@@ -50,6 +53,7 @@ Not suitable for business users
 Reference: http://jruleengine.sourceforge.net/
 
 **OpenL Tablets**
+
 Pros:
 
 Rules are created in Excel
